@@ -725,7 +725,40 @@ section { padding: var(--space-6) 0; }
   .cat-detail.reverse .cat-visual { order: 0; }
 }
 
-/* Reveal on scroll */
+/* --------------------------------------------------------------------------
+   Why Gramora — stamp + trust grid layout
+   -------------------------------------------------------------------------- */
+.why-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: var(--space-5);
+  align-items: center;
+}
+@media (max-width: 800px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .why-grid .section-head { margin-left: auto; margin-right: auto; text-align: center; }
+  .why-grid .trust-item { text-align: left; }
+}
+
+/* --------------------------------------------------------------------------
+   Mobile spacing scale-down — the --space-6/5 scale is tuned for desktop
+   section rhythm; shrink it on phones so sections don't feel oversized.
+   -------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  :root {
+    --space-5: 2.25rem;
+    --space-6: 3rem;
+    --space-7: 4.5rem;
+  }
+  .hero { padding-top: var(--space-6); padding-bottom: var(--space-6); }
+  .cta-banner { padding: var(--space-4) var(--space-3); flex-direction: column; align-items: flex-start; }
+  .cta-actions { width: 100%; }
+  .cta-actions .store-btn { flex: 1; justify-content: center; }
+  .hero-badges { gap: var(--space-3); }
+}
 .reveal {
   opacity: 0;
   transform: translateY(16px);

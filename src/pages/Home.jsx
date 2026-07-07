@@ -149,10 +149,7 @@ export const Home = React.memo(function Home() {
 
       {/* WHY GRAMORA */}
       <section className="bg-paper">
-        <div
-          className="container"
-          style={{ display: 'grid', gridTemplateColumns: '0.8fr 1.2fr', gap: 'var(--space-5)', alignItems: 'center' }}
-        >
+        <div className="container why-grid">
           <div className="reveal" style={{ display: 'flex', justifyContent: 'center' }}>
             <Stamp variant="rust" />
           </div>
