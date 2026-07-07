@@ -1,4 +1,5 @@
 import React from 'react';
+import { Apple, Carrot, Wheat, Nut, Milk } from 'lucide-react';
 
 // The Gramora brand mark — sack/leaf silhouette. Kept exactly as designed.
 export const BrandMark = React.memo(function BrandMark({ className = 'brand-mark', light = false }) {
@@ -80,49 +81,23 @@ export const InboxIcon = React.memo(function InboxIcon() {
 });
 
 export const FruitIcon = React.memo(function FruitIcon({ className = 'crate-icon' }) {
-  return (
-    <svg className={className} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M24 10c-7 5-12 11-12 18a12 12 0 0 0 24 0c0-7-5-13-12-18Z" stroke="currentColor" strokeWidth="1.5" />
-      <path d="M24 6c1.5 1.5 3 3 3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
-  );
+  return <Apple className={className} strokeWidth={1.5} />;
 });
 
 export const VegetableIcon = React.memo(function VegetableIcon({ className = 'crate-icon' }) {
-  return (
-    <svg className={className} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M24 8v14M14 30c4-8 6-9 10-8s6 0 10 8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-      <path d="M14 30c-2 6 2 10 10 10s12-4 10-10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
-  );
+  return <Carrot className={className} strokeWidth={1.5} />;
 });
 
 export const GrainIcon = React.memo(function GrainIcon({ className = 'crate-icon' }) {
-  return (
-    <svg className={className} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M24 6c2 6 2 10 0 16M24 6c-2 6-2 10 0 16M18 12c2 4 2 6 0 10M30 12c-2 4-2 6 0 10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-      <line x1="24" y1="22" x2="24" y2="42" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
-  );
+  return <Wheat className={className} strokeWidth={1.5} />;
 });
 
 export const DryFruitIcon = React.memo(function DryFruitIcon({ className = 'crate-icon' }) {
-  return (
-    <svg className={className} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <ellipse cx="18" cy="20" rx="8" ry="10" stroke="currentColor" strokeWidth="1.5" />
-      <ellipse cx="30" cy="26" rx="7" ry="9" stroke="currentColor" strokeWidth="1.5" />
-      <ellipse cx="24" cy="34" rx="6" ry="8" stroke="currentColor" strokeWidth="1.5" />
-    </svg>
-  );
+  return <Nut className={className} strokeWidth={1.5} />;
 });
 
 export const DairyIcon = React.memo(function DairyIcon({ className = 'crate-icon' }) {
-  return (
-    <svg className={className} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M20 6h8l3 8v24a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5V14Z" stroke="currentColor" strokeWidth="1.5" />
-      <line x1="17" y1="22" x2="31" y2="22" stroke="currentColor" strokeWidth="1.5" />
-    </svg>
-  );
+  return <Milk className={className} strokeWidth={1.5} />;
 });
 
 export const SourceIcon = React.memo(function SourceIcon() {
