@@ -31,7 +31,7 @@ export const Footer = React.memo(function Footer() {
             <h4>Reach us</h4>
             <ul>
               <li><span>hello@gramora.app</span></li>
-              <li><span>Dehradun, Uttarakhand</span></li>
+              <li><span>Delhi, India</span></li>
             </ul>
           </div>
         </div>

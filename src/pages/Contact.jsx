@@ -61,7 +61,7 @@ export const Contact = React.memo(function Contact() {
                 <PinIcon />
                 <div>
                   <strong>Based in</strong>
-                  <span>Dehradun, Uttarakhand</span>
+                  <span>Delhi, India</span>
                 </div>
               </div>
               <div className="contact-detail">
