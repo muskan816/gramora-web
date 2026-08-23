@@ -1,12 +1,12 @@
-import React, { useState, useCallback } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { BrandMark, MenuIcon } from './Icons.jsx';
+import React, { useState, useCallback } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { BrandMark, MenuIcon } from "./Icons.jsx";
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Home' },
-  { to: '/about', label: 'About' },
-  { to: '/categories', label: 'Categories' },
-  { to: '/contact', label: 'Contact' },
+  { to: "/", label: "Home" },
+  { to: "/about", label: "About" },
+  { to: "/categories", label: "Categories" },
+  { to: "/contact", label: "Contact" },
 ];
 
 export const Header = React.memo(function Header() {
@@ -20,8 +20,8 @@ export const Header = React.memo(function Header() {
     <header className="site-header">
       <nav className="nav">
         <Link to="/" className="brand" onClick={closeMenu}>
-          <BrandMark />
-          Gramora
+          <img src="/zoomed_logo.png" alt="Gramvigo" className="brand-logo" />
+          Gramvigo
         </Link>
         <button
           className="nav-toggle"
@@ -32,12 +32,12 @@ export const Header = React.memo(function Header() {
         >
           <MenuIcon />
         </button>
-        <ul className={`nav-links${open ? ' open' : ''}`}>
+        <ul className={`nav-links${open ? " open" : ""}`}>
           {NAV_ITEMS.map((item) => (
             <li key={item.to}>
               <Link
                 to={item.to}
-                aria-current={pathname === item.to ? 'page' : undefined}
+                aria-current={pathname === item.to ? "page" : undefined}
                 onClick={closeMenu}
               >
                 {item.label}

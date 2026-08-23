@@ -11,8 +11,12 @@ export const Footer = React.memo(function Footer() {
         <div className="footer-grid">
           <div>
             <div className="footer-brand">
-              <BrandMark light />
-              Gramora
+              <img
+                src="/zoomed_logo.png"
+                alt="Gramvigo"
+                className="footer-logo"
+              />
+              Gramvigo
             </div>
             <p className="footer-tag">
               Wholesale-grade fruits, vegetables, grains, dry fruits and dairy, delivered on your schedule.
@@ -30,13 +34,13 @@ export const Footer = React.memo(function Footer() {
           <div className="footer-col">
             <h4>Reach us</h4>
             <ul>
-              <li><span>hello@gramora.app</span></li>
+              <li><span>hello@gramvigo.app</span></li>
               <li><span>Delhi, India</span></li>
             </ul>
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© {year} Gramora. All rights reserved.</span>
+          <span>© {year} Gramovigo. All rights reserved.</span>
           <span>Information only — ordering opens in the app.</span>
         </div>
       </div>

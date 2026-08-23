@@ -22,7 +22,7 @@ export const Stamp = React.memo(function Stamp({ variant = 'rust', size = 'lg', 
       <circle cx="80" cy="80" r="58" fill="none" stroke="currentColor" strokeWidth="1.5" strokeDasharray="2 4" />
       <text fontFamily="IBM Plex Mono, monospace" fontSize="11" letterSpacing="2" fill="currentColor">
         <textPath href={`#${ringId}`} startOffset="2%">
-          GRAMORA · BULK &amp; FRESH · WHOLESALE ·
+          GRAMVIGO · BULK &amp; FRESH · WHOLESALE ·
         </textPath>
       </text>
       <path d="M80 55c-9 7-15 15-15 23a15 15 0 0 0 30 0c0-8-6-16-15-23Z" fill="currentColor" />

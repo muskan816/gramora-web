@@ -18,10 +18,10 @@ export const About = React.memo(function About() {
     <div ref={containerRef}>
       <section className="page-hero">
         <div className="container reveal">
-          <span className="eyebrow">About Gramora</span>
+          <span className="eyebrow">About Gramvigo</span>
           <h1>We got tired of the monthly mandi run.</h1>
           <p>
-            Gramora started as a way to skip the physical trip to buy grain, produce and dairy in bulk — and turn
+            Gramvigo started as a way to skip the physical trip to buy grain, produce and dairy in bulk — and turn
             it into something you can schedule from home.
           </p>
         </div>
@@ -79,7 +79,7 @@ export const About = React.memo(function About() {
             Still a small team, still figuring it out in public.
           </h2>
           <p className="reveal" style={{ marginTop: 'var(--space-2)', color: 'var(--ink-soft)' }}>
-            Gramora is early. We&apos;re building the app alongside the people who&apos;ll actually use it, one
+            Gramvigo is early. We&apos;re building the app alongside the people who&apos;ll actually use it, one
             delivery window at a time.
           </p>
           <div className="reveal" style={{ marginTop: 'var(--space-3)' }}>

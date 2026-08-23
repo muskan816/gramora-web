@@ -63,7 +63,7 @@ export const Home = React.memo(function Home() {
               Buy grain by the <em>sack</em>,<br />not the scoop.
             </h1>
             <p className="hero-sub">
-              Gramora brings wholesale-grade fruits, vegetables, grains, dry fruits and dairy to your door — in
+              Gramvigo brings wholesale-grade fruits, vegetables, grains, dry fruits and dairy to your door — in
               bulk, on a delivery window that fits your kitchen.
             </p>
             <div className="hero-ctas">
@@ -155,7 +155,7 @@ export const Home = React.memo(function Home() {
           </div>
           <div>
             <div className="section-head reveal" style={{ marginBottom: 'var(--space-3)' }}>
-              <span className="eyebrow">Why Gramora</span>
+              <span className="eyebrow">Why Gramvigo</span>
               <h2>Wholesale trust, household scale.</h2>
             </div>
             <div className="trust-grid">
@@ -179,7 +179,7 @@ export const Home = React.memo(function Home() {
           <div className="cta-banner reveal">
             <div>
               <span className="eyebrow">Coming to your pocket</span>
-              <h2>Gramora, on your phone.</h2>
+              <h2>Gramvigo, on your phone.</h2>
               <p>The app is where you&apos;ll actually place orders and manage delivery windows. This site is just the front counter.</p>
             </div>
             <div className="cta-actions">

@@ -19,9 +19,9 @@ export const Contact = React.memo(function Contact() {
       e.preventDefault();
       if (!form.name.trim() || !form.email.trim() || !form.message.trim()) return;
 
-      const subject = encodeURIComponent(`Message from ${form.name} via Gramora site`);
+      const subject = encodeURIComponent(`Message from ${form.name} via Gramvigo site`);
       const body = encodeURIComponent(`${form.message}\n\n— ${form.name} (${form.email})`);
-      window.location.href = `mailto:hello@gramora.app?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:hello@gramvigo.app?subject=${subject}&body=${body}`;
 
       setSubmitted(true);
       setForm({ name: '', email: '', topic: TOPICS[0], message: '' });
@@ -47,7 +47,7 @@ export const Contact = React.memo(function Contact() {
                 <MailIcon />
                 <div>
                   <strong>Email</strong>
-                  <span>hello@gramora.app</span>
+                  <span>hello@gramvigo.app</span>
                 </div>
               </div>
               <div className="contact-detail">

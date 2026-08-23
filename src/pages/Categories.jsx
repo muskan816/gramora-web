@@ -86,7 +86,7 @@ export const Categories = React.memo(function Categories() {
           <div className="cta-banner reveal" style={{ background: 'var(--forest-deep)' }}>
             <div>
               <span className="eyebrow">Ready to plan an order?</span>
-              <h2>Ordering happens in the Gramora app.</h2>
+              <h2>Ordering happens in the Gramvigo app.</h2>
               <p>This page is just the catalogue — quantities, delivery scheduling and checkout live in the app once it&apos;s live.</p>
             </div>
             <div className="cta-actions">
